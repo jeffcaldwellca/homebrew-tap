@@ -1,6 +1,6 @@
 cask "macspanso" do
-  version "1.5.0"
-  sha256 "fad63bb2b5e9a1a79eb14799461ceb5aa3872f6c33757f735503da7f72974dd6"
+  version "1.6.0"
+  sha256 "d914c1795f56a377d5196f704ceed84cda355e50070c5ce747dc4443af60fb59"
 
   url "https://github.com/jeffcaldwellca/macspanso/releases/download/v#{version}/macspanso-#{version}.dmg"
   name "macspanso"
