@@ -1,6 +1,6 @@
 cask "teleport-ftp" do
-  version "1.3.3"
-  sha256 "e6432b8fbee12eec010ddc8dd54d70518fe2f5ca5f11f641275f85c1ace5145f"
+  version "1.3.4"
+  sha256 "2cd1581cea225c2223f56c16f148775718bb863a14f435ea0a41353db50f4a5e"
 
   url "https://github.com/jeffcaldwellca/teleport/releases/download/v#{version}/Teleport-#{version}.dmg"
   name "Teleport"
